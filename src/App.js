@@ -1,23 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
-
+import React from "react";
+import Student from "./components/Student";
+import "./App.css";
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ 
+      backgroundColor: "#f0f8ff",
+      textAlign: "center",
+      padding: "20px"
+    }}>
+      
+      <h1 style={{ 
+        color: "blue",
+        fontSize: "36px"
+      }}>
+        Parth Gulbhile
+      </h1>
+
+      <h2>Second Year Engineering</h2>
+
+      <p>
+        Hello! I am a Second-year engineering student learning React.
+        I am interested in web development and programming.
+      </p>
+
+      <Student />
+
     </div>
   );
 }
